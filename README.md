@@ -1,2 +1,2 @@
-# cloud_resume
-Obuya Cloud resume Challenge
+# Obuya Getting to Cloud
+Welcome to my Cloud Journey

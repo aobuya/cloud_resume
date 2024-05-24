@@ -32,4 +32,9 @@ jobs:
       run: |
             az logout
       if: always()
-
+      
+    - name: Login to Azure
+      uses: azure/login@v1
+      with:
+        clientId: ${{ env.AZURE_CLIENT_ID }}
+        tenantId: ${{ env.AZURE_TENANT_ID }}

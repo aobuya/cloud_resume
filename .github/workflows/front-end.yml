@@ -1,4 +1,4 @@
-name: Blob storage website CI
+name: Deploy_frontend
 #Deploy push is made on front end folder
 
 on:
@@ -20,12 +20,8 @@ jobs:
       uses: azure/CLI@v1
       with:
         inlineScript: |
-            az storage blob upload-batch --account-name obuyaresumeacr --auth-mode key -d '$web' -s frontend/
-    - name: Purge CDN endpoint
-      uses: azure/CLI@v1
-      with:
-        inlineScript: |
-           az cdn endpoint purge --content-paths  "/*" --profile-name "obuyaresume-static" --name "obuyaresume-static" --resource-group "azureresumeobuya"
+            az storage blob upload-batch --account-name obuyaresumesac --auth-mode key -d '$web' -s frontend/
+
 
   # Azure logout
     - name: logout

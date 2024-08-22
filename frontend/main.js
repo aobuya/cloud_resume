@@ -2,7 +2,7 @@ window.addEventListener('DOMContentLoaded', (event) => {
     getVisitCount();
 });
 
-const functionApi = 'http://localhost:7071/api/GetResumeCounter';
+const functionApi = 'https://cloud-counter.azurewebsites.net/api/GetResumeCounter?code=XYg0U0s5KfNoGFDgyN0M59sI0-s2rXAm5AV5cNi4a4RpAzFuSl-kPg%3D%3D';
 
 const getVisitCount = () => {
     fetch(functionApi)

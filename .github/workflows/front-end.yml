@@ -22,7 +22,6 @@ jobs:
         inlineScript: |
             az storage blob upload-batch --account-name obuyaresumesac --auth-mode key -d '$web' -s frontend/
 
-
   # Azure logout
     - name: logout
       run: |
